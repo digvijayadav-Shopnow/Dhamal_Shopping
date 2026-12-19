@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Shop fashion, electronics, footwear, beauty, home essentials and more at DHAMAL SHOPPING. Order easily on WhatsApp.">
+  <title>DHAMAL SHOPPING | Everything. One Place.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">A BETTER WAY TO SHOP <span>·</span> ORDER DIRECTLY ON WHATSAPP</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Dhamal Shopping home"><span class="brand-mark">D</span><span>DHAMAL<span class="brand-light"> SHOPPING</span><small>EVERYTHING. ONE PLACE.</small></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="searchToggle" aria-label="Open search">⌕</button>
+      <button class="cart-button" id="cartOpen" aria-label="Open cart">BAG <span id="cartCount">0</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <div class="search-bar" id="searchBar"><input id="searchInput" type="search" placeholder="Search products, categories..." aria-label="Search products"><button id="clearSearch">CLEAR</button></div>
+  <nav class="mobile-nav" id="mobileNav"><a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE DHAMAL EDIT · 2026</p>
+        <h1>Good finds.<br><em>Great prices.</em></h1>
+        <p class="hero-text">Discover everyday essentials and the latest picks across the things you love.</p>
+        <a class="primary-button" href="#shop">EXPLORE THE STORE <span>↗</span></a>
+        <div class="hero-note"><span class="dot"></span> SIMPLE SHOPPING. PERSONAL SERVICE.</div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-art-top">CURATED FOR EVERY DAY <span>01 / 04</span></div>
+        <div class="hero-circle"><span>DS</span></div>
+        <div class="hero-art-bottom"><span>STYLE</span><span>TECH</span><span>LIVING</span></div>
+      </div>
+    </section>
+
+    <section class="trust-strip"><div><strong>01</strong><span>Curated categories</span></div><div><strong>02</strong><span>Easy WhatsApp ordering</span></div><div><strong>03</strong><span>UPI payment option</span></div></section>
+
+    <section class="section categories-section" id="categories">
+      <div class="section-heading"><div><p class="eyebrow">FIND YOUR FAVOURITE</p><h2>Shop by category</h2></div><p class="muted">A little bit of everything.</p></div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+
+    <section class="section products-section" id="shop">
+      <div class="section-heading product-heading"><div><p class="eyebrow">THE COLLECTION</p><h2>Featured products</h2></div><div class="product-tools"><span id="resultCount" class="muted"></span><select id="sortSelect" aria-label="Sort products"><option value="featured">Sort: Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option><option value="name">Name: A to Z</option></select></div></div>
+      <div class="filter-row" id="filterRow"></div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>No products found. Try another search or category.</div>
+    </section>
+
+    <section class="promo-band"><div><p class="eyebrow">SHOP YOUR WAY</p><h2>Your next favourite<br>is just a message away.</h2></div><a class="light-button" href="https://wa.me/918308652628" target="_blank" rel="noopener">CHAT WITH US ↗</a></section>
+
+    <section class="section about-section" id="about"><p class="eyebrow">A LITTLE ABOUT US</p><h2>Shopping made<br><em>straightforward.</em></h2><p>DHAMAL SHOPPING brings multiple everyday categories together in one simple online store. Browse the collection, add your picks to the bag and send your order directly to us on WhatsApp.</p></section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-main"><div><a class="brand footer-brand" href="#"><span class="brand-mark">D</span><span>DHAMAL<span class="brand-light"> SHOPPING</span><small>EVERYTHING. ONE PLACE.</small></span></a><p class="footer-tagline">Good finds. Great prices.</p></div><div><p class="footer-title">EXPLORE</p><a href="#shop">Shop all</a><a href="#categories">Categories</a><a href="#about">About us</a></div><div><p class="footer-title">GET IN TOUCH</p><a href="https://wa.me/918308652628" target="_blank" rel="noopener">WhatsApp: +91 83086 52628</a><a href="mailto:hello@dhamalshopping.com">Email: hello@dhamalshopping.com</a></div></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> DHAMAL SHOPPING</span><span>MADE FOR EVERYDAY DISCOVERY.</span></div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag <span id="drawerCount">(0)</span></h2></div><button class="close-button" id="cartClose" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer"><div class="subtotal"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div><p class="small-note">Delivery charges, availability and final total will be confirmed on WhatsApp.</p><button class="primary-button full-button" id="checkoutWhatsApp">ORDER ON WHATSAPP ↗</button><button class="upi-button" id="payUpi">PAY VIA UPI</button><p class="small-note">UPI payment is optional. Confirm your order and amount with us before paying.</p></div>
+  </aside>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
